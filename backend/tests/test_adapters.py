@@ -177,7 +177,7 @@ def test_providers_report_configuration(monkeypatch):
 def test_dota_medals_and_ids():
     assert dota.medal(42) == ("Archon 2", 16.0)
     assert dota.medal(80)[0] == "Immortal" and dota.medal(None) == (None, None)
-    assert dota.account_id_from("76561198181164587") == 220898859  # SteamID64 -> friend ID
+    assert dota.account_id_from("76561198000000001") == 39734273  # SteamID64 -> friend ID
     assert dota.account_id_from("220898859") == 220898859 and dota.account_id_from("Miracle-") is None
     assert dota.hero(1)[0] == "Anti-Mage" and dota.hero(99999) == ("Hero 99999", None, None)
 
